@@ -6,7 +6,7 @@
 
 **Status key:** 🟡 unconfirmed · ✅ confirmed by Maya · ❌ rejected by Maya
 
-**Last updated:** 2026-09-19
+**Last updated:** 2026-12-10
 
 | # | Date | Assumption | Why we assumed it | Who made it | Risk if wrong | Status |
 |---|---|---|---|---|---|---|
@@ -60,6 +60,8 @@
 | A-040 | 2026-09-19 | Maya ran ocean adventure camps "since 2009" | **Stated in a Chief of Staff steer, 2026-09-19. It is NOT in `known-facts.md`, which records the camp operation in the past tense with no year.** `founder-profile.md` forbids stating years without written confirmation. | Sales | Medium — **no year appears in any outreach draft until Maya confirms it.** A wrong credential claim damages the brand's core trust asset. | 🟡 |
 
 ---
+| A-049 | 2026-12-10 | Monthly leaving rate (churn) for the subscription is somewhere between 5% and 15%; plans use 10% as the middle case | Only one renewal has ever been attempted, so no real rate exists. Three scenarios keep the plan honest about how much the rate matters | Main chat, in `sales/route-to-3000-subscribers.md` | **High.** Every timeline and every "sign-ups needed" figure moves with it. Replace with the real rate once two months of renewals exist | 🟡 |
+| A-050 | 2026-12-10 | Card processing costs about 2.9% + $0.30 per payment ($1.63 on $45.99) | Standard published Stripe rate; the real statement has not been seen | Main chat, in `sales/route-to-3000-subscribers.md` | Low. A few cents per subscriber either way | 🟡 |
 
 ## How to add a row
 

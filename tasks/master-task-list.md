@@ -17,7 +17,10 @@
 | # | Task | Owner | Why now |
 |---|---|---|---|
 | D-1 | ✅ ~~Decide the goal~~ — **3,000 monthly subscribers** (D-018, 2026-12-10) | Maya | Done |
-| D-12 | **Build the route to 3,000 subscribers** — sign-ups needed per month, cancellations, cost per subscriber, packing capacity | Chief of Staff with CFO, Sales, Ops, CX | Replaces `sales/path-to-2000-kits.md` as the main plan |
+| D-12 | ✅ Route to 3,000 built — `sales/route-to-3000-subscribers.md` (2026-12-10). Stage 1 jobs are below | Main chat | Done |
+| D-15 | **Draft the failed-payment reply and the "why did you cancel?" question** | Customer Experience → Maya | Renewals start Dec 13 |
+| D-16 | **Cost one full kit and one box of postage** (R-2) | Finance Manager, needs Maya's figures | Sets how much a subscriber may cost to win |
+| D-17 | **Draft the subscription email to the ~2,555 FluentCRM contacts** and finish the Free Ocean Game welcome series | Sales → Maya | Largest audience that can be emailed today |
 | D-13 | ✅ Subscriber count taken from MemberPress emails: 17 active, 1 cancelled (2026-12-10). Confirm against MemberPress → Members when convenient | Maya | Done, pending a check |
 | D-14 | 🔴 **Watch the first renewals, Dec 13–29** — 12 subscribers reach their second payment; the only renewal so far failed once and then cancelled | CX (draft a failed-payment reply) → Maya | First real reading of how long subscribers stay |
 | D-2 | 🔴 **Take down the Black Friday "2 FREE KITS" banners** | Maya's OK, then store work | Expired Nov 30; still promising a free offer |

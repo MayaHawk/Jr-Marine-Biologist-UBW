@@ -26,6 +26,10 @@
 | DH-11 | ~~How many subscribers are active today?~~ **ANSWERED 2026-12-10 from MemberPress emails: 17 (ESTIMATE).** Still worth one look at MemberPress → Members to confirm. | CFO, Sales | 🟨 |
 | DH-13 | ~~How many have cancelled?~~ **ANSWERED 2026-12-10: 1 real cancellation (after a failed second payment), plus Maya's own test.** | CFO, CX | ✅ |
 | DH-12 | Local pickup at $39.99: the calendar claims about $28–30 profit per kit on a "$10 box cost cap". Is $10 the real cost of a packed kit? | Finance, CFO | ⬜ |
+| R-1 | **Do prepaid bundle and gift-subscription families count toward the 3,000?** | Sales, CFO | ⬜ |
+| R-2 | 🔴 **What does one kit cost to fill, and what is the postage on one box?** Nobody can set an ad budget without it. | Finance, CFO | ⬜ |
+| R-3 | **How much is being spent on Meta ads a month right now?** | CFO | ⬜ |
+| R-4 | **What happens after kit 24?** Without something to continue to, every subscriber leaves at month 24. | Product, Sales | ⬜ |
 
 ---
 
