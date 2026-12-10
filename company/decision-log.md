@@ -199,3 +199,18 @@ Each entry uses this shape:
 - **Affects:** `CLAUDE.md`, `.claude/agents/chief-financial-officer.md`, `.claude/agents/finance-manager.md`, `finance/README.md`, both `workflows/` files
 - **Revisit when:** the two finance roles overlap in practice, or Maya hires a human CFO, bookkeeper, or CPA.
 
+---
+
+### D-017 — The December handoff overrides older files
+- **Date:** 2026-12-10 (handoff prepared 2026-12-09)
+- **Decision:** Maya's "Under Blue Waters: Agent Handoff" is filed at `company/HANDOVER-FROM-UBW-PROJECT.md` and wins wherever older files in this repository disagree with it.
+- **Made by:** Maya Hawk (pasted the handoff into the main chat; its own rule is "the newer dated decision wins").
+- **Decisions it carries that reverse or replace earlier entries here** *(all CONFIRMED by the handoff; dates are the handoff's)*:
+  - **D-005 reversed:** the monthly subscription is back at $45.99/month and is the main offer.
+  - **D-006 replaced:** single kit $49.99 ($45.99 each for 2+) · 12-kit bundle $499.99 · 24-kit bundle $949.99 · Gift Subscription $137.97 / $499.99 (live Nov 17) · Digital Library $99 (live Nov 15) · digital packs $9.99.
+  - **D-012 (no refunds) partly replaced:** unopened kits are returnable within 30 days; opened kits and downloads are not. D-007 stands: no refund, credit or discount is offered without Maya's OK each time.
+  - **New:** local pickup at $10 off (Dec 2026) · partner program at $5 per kit / $7 per new subscriber (Dec 8) · one kit per box (Dec 2) · Homeschool by the Sea running Fridays · info@ emails signed "Raina".
+- **NOT decided by this entry:** the business goal. The handoff says 3,000 monthly subscribers; D-010 says 2,000 kits. That is Maya's call (open question DH-1).
+- **Affects:** every file. `known-facts.md` and `product-catalog.md` carry a notice pointing to the handoff until they are rewritten line by line.
+- **Revisit when:** Maya updates the handoff.
+

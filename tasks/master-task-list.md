@@ -1,12 +1,32 @@
 # Master Task List
 
 **Owner:** Chief of Staff — the single backlog for the whole business.
-**Last updated:** 2026-08-18
+**Last updated:** 2026-12-10
 
 **Status key:** ⬜ not started · 🟦 in progress · ⏸️ blocked · ✅ done
 **Priority:** P1 (this week) · P2 (this month) · P3 (later)
 
 > Nothing here has been executed. Everything requires Maya to start it, and anything external requires her approval.
+
+---
+
+## 🚨 THIS WEEK — rebuilt 2026-12-10 from the December handoff
+
+*Source: `company/HANDOVER-FROM-UBW-PROJECT.md` section 16, and the Dec 9 – Jan 4 content calendar in Google Drive. **Everything below this section is from September and is largely superseded.***
+
+| # | Task | Owner | Why now |
+|---|---|---|---|
+| D-1 | 🔴 **Decide the goal** — 3,000 subscribers or 2,000 kits (DH-1) | Maya | Everything else is measured against it |
+| D-2 | 🔴 **Take down the Black Friday "2 FREE KITS" banners** | Maya's OK, then store work | Expired Nov 30; still promising a free offer |
+| D-3 | 🔴 **Check the fossil-tooth claim before more Sharks posts** (DH-2) | Maya | A wrong product claim in an ad |
+| D-4 | 🔴 **Christmas: order-by date is Sun Dec 13** — confirm carrier and that stock is packed | Maya | Three days away |
+| D-5 | **Confirm the list of Nov 11–30 subscribers owed kit 12 + bonus kit** | Maya | A promise to customers with no record yet |
+| D-6 | **FAU Shark Lab call, Tue Dec 15** — prepare talking points | Sales (draft) → Maya | Already booked |
+| D-7 | **Confirm Homeschool by the Sea price** and fix the sign-up page deposit wording (DH-3) | Maya | Classes run Dec 11 and Dec 18 |
+| D-8 | **Rewrite calendar captions to match the social rules** (DH-4) | Social (draft) → Maya | 216 rows waiting on approval |
+| D-9 | **Verify the ~30,000-parent list** with a verification service (DH-5) | Maya | Biggest untapped audience; unsafe to email unverified |
+| D-10 | Sibling discount not automatic · two SEO plugins active · FAQ delivery days · topic 19 pack teaches the wrong lesson | Maya's OK, then store work | Handoff section 16, items 3, 4, 11, 13 |
+| D-11 | **Rewrite `known-facts.md` and `product-catalog.md` line by line against the handoff** | Chief of Staff, Product | They carry only a notice today |
 
 ---
 

@@ -6,7 +6,13 @@
 
 ---
 
-## 🔄 A0. MODEL CHANGE — September 2026
+> ## 🔴 PARTLY OUT OF DATE — read `company/HANDOVER-FROM-UBW-PROJECT.md` first (2026-12-10, D-017)
+> Maya's December handoff is newer than this file. Where the two disagree, **the handoff wins**:
+> the subscription is back, the single kit is $49.99, the 12-kit bundle is $499.99, stores and
+> payment systems have changed, and all 24 digital packs are live. Entries below dated September
+> or earlier have not yet been checked against it one by one.
+
+## 🔄 A0. MODEL CHANGE — September 2026 *(reversed — the subscription is back)*
 
 **The subscription is gone.** The business sells one-off kits, prepaid bundles, and digital products. Nothing auto-renews. *(Decision D-005, 2026-09-17.)*
 

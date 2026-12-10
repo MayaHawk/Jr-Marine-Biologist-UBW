@@ -5,6 +5,9 @@
 
 ---
 
+> ## 🔴 GOAL IN QUESTION (2026-12-10)
+> The December handoff (`company/HANDOVER-FROM-UBW-PROJECT.md`) states the main goal as **3,000 monthly subscribers**. This page says 2,000 kits. Maya has not said which stands — open question **DH-1**. The warm-list arithmetic below also predates the ~2,555 FluentCRM contacts and the unverified ~30,000-parent list.
+
 ## 🎯 THE GOAL — set by Maya, 2026-09-19
 
 > # Sell 2,000 kits, as quickly as possible, for as much as possible.

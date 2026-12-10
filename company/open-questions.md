@@ -4,8 +4,27 @@
 
 **How to use this file:** answer the questions in the **Priority 1** block first — they unblock the most work. Answers get moved into `company/known-facts.md`.
 
-**Last updated:** 2026-09-19
+**Last updated:** 2026-12-10
 **Status key:** ⬜ open · 🟨 partly answered · ✅ answered
+
+---
+
+## 🔴 DECEMBER HANDOFF — added 2026-12-10, answer these first
+
+| # | Question | Who needs it | Status |
+|---|---|---|---|
+| **DH-1** | **Which goal stands: 3,000 monthly subscribers (handoff) or 2,000 kits sold (D-010)?** Or both, with one first? Every plan is measured against this. | Everyone | ⬜ |
+| DH-2 | **Does every Sharks kit contain a real fossil tooth at all three age levels?** The Dec 9 reel caption says every kit does. The handoff says fossil teeth go in Sharks and Sea Before Time kits; earlier card files say the younger level makes a clay tooth. | Product, Social | ⬜ |
+| DH-3 | **Homeschool by the Sea price: is $90 per child confirmed?** The handoff marks it "not re-confirmed Dec 9"; the content calendar says to confirm before posting. | Sales, Social | ⬜ |
+| DH-4 | **The content calendar (Dec 9 – Jan 4) breaks three handoff rules.** Captions say "drop it below" and "comment 🦈" (rule: never ask for comments); it plans 8 items a day (rule: 3 posts + 5 stories — same total, check it is what you want); Christmas orders are to ship Ground Advantage (rule: Media Mail). Rewrite the captions? | Social, Ops | ⬜ |
+| DH-5 | **Is the ~30,000-parent list verified yet?** It is not in FluentCRM. Until it is verified it should not be emailed. | Sales | ⬜ |
+| DH-6 | **Refund policy for unshipped gift-subscription kits** — not set. | CX | ⬜ |
+| DH-7 | **Do customers get a discount when they use a partner code?** Not decided. | Sales, CFO | ⬜ |
+| DH-8 | Starter Kit: is Sea Turtles still a first-box choice, and is the Starter Kit page now the main "Start Here" link? | Sales, Social | ⬜ |
+| DH-9 | International shipping (Canada $20, UK $24 per kit): is it live? | Ops, CX | ⬜ |
+| DH-10 | Is Florida sales tax being charged correctly in the store? *(A question for a CPA or bookkeeper, not the team.)* | CFO | ⬜ |
+| DH-11 | How many monthly subscribers are active today? Last count was 6 on Nov 18. | CFO, Sales | ⬜ |
+| DH-12 | Local pickup at $39.99: the calendar claims about $28–30 profit per kit on a "$10 box cost cap". Is $10 the real cost of a packed kit? | Finance, CFO | ⬜ |
 
 ---
 

@@ -4,7 +4,14 @@
 
 **Editing rule:** an agent may add to this file only when Maya has explicitly stated or approved the fact. Every entry is dated. If you are not certain it came from Maya, it goes in `assumptions-log.md` instead.
 
-**Last updated:** 2026-09-19
+**Last updated:** 2026-12-10 (notice added; entries below not yet revised)
+
+> ## 🔴 PARTLY OUT OF DATE — read `company/HANDOVER-FROM-UBW-PROJECT.md` first (2026-12-10, D-017)
+> Maya's December handoff is newer than this file. Where the two disagree, **the handoff wins**:
+> the subscription is back, the single kit is $49.99, the 12-kit bundle is $499.99, stores and
+> payment systems have changed, and all 24 digital packs are live. Entries below dated September
+> or earlier have not yet been checked against it one by one.
+
 
 ---
 

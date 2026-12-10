@@ -13,6 +13,13 @@ Last updated: 2026-12-10
 > Anything in this repository dated before **2026-09-19** may be stale: a month of work happened
 > in a separate project that this repository could not see. Check `company/known-facts.md`
 > against reality before relying on it.
+>
+> ## 🔴 READ THE DECEMBER HANDOFF FIRST (added 2026-12-10, decision D-017)
+> Maya's handoff of Dec 9, 2026 is filed at `company/HANDOVER-FROM-UBW-PROJECT.md`. It is newer than almost
+> everything else here. **Where it disagrees with another file, the handoff wins** — including on
+> prices, the subscription (it is back, and is the main offer), and the product list below.
+> **The goal is in question:** the handoff says 3,000 monthly subscribers; this file says 2,000 kits.
+> Until Maya picks one (`company/open-questions.md`, DH-1), do not build plans on either number alone.
 
 ---
 
@@ -52,7 +59,7 @@ Every recommendation must connect to that. Note the built-in tension: *quickly* 
 
 **The arithmetic that shapes strategy:** the 781-contact warm list reaches at most ~4–10% of the goal; even every mailable contact buying one kit reaches 52%. **2,000 requires bulk buyers** — 20 buyers at 100 kits each, or 40 at 50. Detail in `company/goals-and-metrics.md`.
 
-*(The previous goal concerned subscriptions, which were discontinued on 2026-09-17.)*
+*(The previous goal concerned subscriptions, which were discontinued on 2026-09-17 — **and have since been brought back; see the December handoff and DH-1.**)*
 
 Full detail lives in `company/business-overview.md`. **Do not restate business facts from memory — read the file.**
 
@@ -221,4 +228,4 @@ templates/                   ← reusable formats
 tasks/master-task-list.md    ← the backlog
 ```
 
-**Before starting any task, read:** `company/business-overview.md`, `company/known-facts.md`, `company/brand-voice-guide.md`, and `company/team-operating-rules.md`.
+**Before starting any task, read:** `company/business-overview.md`, `company/known-facts.md`, `company/brand-voice-guide.md`, `company/team-operating-rules.md`, and `company/HANDOVER-FROM-UBW-PROJECT.md`.
