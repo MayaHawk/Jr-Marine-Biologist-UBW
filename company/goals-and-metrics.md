@@ -1,14 +1,47 @@
 # Goals & Metrics
 
-**Last updated:** 2026-08-18
+**Last updated:** 2026-12-10
 **Rule:** every recommendation any agent makes must connect to one of the metrics on this page. If a recommendation cannot name the metric it moves, it is not ready.
 
 ---
 
-> ## 🔴 GOAL IN QUESTION (2026-12-10)
-> The December handoff (`company/HANDOVER-FROM-UBW-PROJECT.md`) states the main goal as **3,000 monthly subscribers**. This page says 2,000 kits. Maya has not said which stands — open question **DH-1**. The warm-list arithmetic below also predates the ~2,555 FluentCRM contacts and the unverified ~30,000-parent list.
+## 🎯 THE GOAL — set by Maya, 2026-12-10 (decision D-018)
 
-## 🎯 THE GOAL — set by Maya, 2026-09-19
+> # 3,000 monthly subscribers to the Marine Biology Adventure Kits.
+
+**CONFIRMED.** This replaces the 2,000-kit goal (D-010).
+
+### What 3,000 subscribers means in numbers
+
+| | | Label |
+|---|---|---|
+| Price per subscriber | $45.99 a month | CONFIRMED (handoff, Dec 9) |
+| Active subscribers, last full count | 6, on 2026-11-18 ($275.94/month) | CONFIRMED (handoff) |
+| Active subscribers today | [NEEDS FOUNDER INPUT] — check MemberPress (DH-11) | NEEDS FOUNDER INPUT |
+| Monthly income at 3,000 | **$137,970** = 3,000 × $45.99, before any discounts, cancellations or costs | ESTIMATE |
+| Kits to pack each month at 3,000 | 3,000 | ESTIMATE (one kit per subscriber per month) |
+| Packing time at 3,000 | **500 hours a month** = 3,000 × 10 minutes (D-014 rate), about three full-time packers | ESTIMATE |
+
+### The three numbers that decide whether the goal is reached
+
+1. **New subscribers per month** — how many sign up.
+2. **Cancellations per month** (often called "churn") — how many leave. No figure exists yet. [NEEDS FOUNDER INPUT]
+3. **Cost to win one subscriber** — ad and partner spend divided by new subscribers. Partner payout is $7 per new subscriber (CONFIRMED); ad cost per subscriber is unknown. [NEEDS FOUNDER INPUT]
+
+A subscription business grows only while sign-ups exceed cancellations, so keeping subscribers matters as much as finding them.
+
+### What must be true before growth is pushed hard
+
+- Kit cost and margin per subscriber month are known (Finance Manager, CFO).
+- Packing does not depend on one person: 3,000 kits a month is far beyond that.
+- The email audience is usable: about 2,555 contacts in FluentCRM (CONFIRMED, Nov 18); the ~30,000-parent list is unverified (DH-5).
+
+---
+
+> ⚠️ **Everything below this line was written for the retired 2,000-kit goal (September 2026).** It is kept for its cost and packing figures. Do not treat it as the current plan.
+
+## 🗄️ RETIRED GOAL — sell 2,000 kits (2026-09-19 to 2026-12-10)
+
 
 > # Sell 2,000 kits, as quickly as possible, for as much as possible.
 

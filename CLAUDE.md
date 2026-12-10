@@ -18,8 +18,7 @@ Last updated: 2026-12-10
 > Maya's handoff of Dec 9, 2026 is filed at `company/HANDOVER-FROM-UBW-PROJECT.md`. It is newer than almost
 > everything else here. **Where it disagrees with another file, the handoff wins** — including on
 > prices, the subscription (it is back, and is the main offer), and the product list below.
-> **The goal is in question:** the handoff says 3,000 monthly subscribers; this file says 2,000 kits.
-> Until Maya picks one (`company/open-questions.md`, DH-1), do not build plans on either number alone.
+> **The goal is now 3,000 monthly subscribers** (D-018, 2026-12-10). The 2,000-kit goal is retired.
 
 ---
 
@@ -44,7 +43,7 @@ It holds:
 - Individual marine science adventure kits
 - Digital marine biology lesson downloads
 - A digital marine biology course
-- Annual prepaid subscriptions *(under consideration)*
+- Prepaid kit bundles and gift subscriptions
 - Homeschool classes, field trips, family adventures *(future)*
 - School partnerships, camp partnerships, wholesale *(future)*
 
@@ -52,14 +51,14 @@ It holds:
 
 **Positioning:** exciting, trustworthy, educational, adventurous, polished, colorful, and created by real marine educators. **It must never read as a generic soft craft subscription box.**
 
-**🎯 THE GOAL (set by Maya 2026-09-19, decision D-010):**
-> **Sell 2,000 kits, as quickly as possible, for as much as possible.**
+**🎯 THE GOAL (set by Maya 2026-12-10, decision D-018):**
+> **3,000 monthly subscribers to the Marine Biology Adventure Kits.**
 
-Every recommendation must connect to that. Note the built-in tension: *quickly* favours bulk and discounts, *for as much as possible* favours full-price direct. Where they conflict, surface the trade-off and ask Maya — do not silently choose.
+Every recommendation must connect to that: say whether it brings in new subscribers, keeps existing ones, or neither. The subscription is $45.99/month and is the main offer. The customer path is: Free Ocean Game or $9.99 digital pack → monthly subscription → bundle. Single kits, bundles, gift subscriptions, digital products and in-person programs still matter, mainly as income now and as ways into the subscription.
 
-**The arithmetic that shapes strategy:** the 781-contact warm list reaches at most ~4–10% of the goal; even every mailable contact buying one kit reaches 52%. **2,000 requires bulk buyers** — 20 buyers at 100 kits each, or 40 at 50. Detail in `company/goals-and-metrics.md`.
+**Where the business stands:** last full count was 6 active subscribers on 2026-11-18 (CONFIRMED by the handoff; current number NEEDS FOUNDER INPUT). Detail in `company/goals-and-metrics.md`.
 
-*(The previous goal concerned subscriptions, which were discontinued on 2026-09-17 — **and have since been brought back; see the December handoff and DH-1.**)*
+*(Goal history: subscriptions originally → 2,000 kits on 2026-09-19 (D-010), after the subscription was discontinued → 3,000 subscribers on 2026-12-10 (D-018), after it was brought back.)*
 
 Full detail lives in `company/business-overview.md`. **Do not restate business facts from memory — read the file.**
 

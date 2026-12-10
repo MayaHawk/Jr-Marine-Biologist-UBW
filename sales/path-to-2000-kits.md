@@ -1,3 +1,5 @@
+> ⚠️ **RETIRED PLAN (2026-12-10).** The goal is now 3,000 monthly subscribers (D-018). This file was built for the 2,000-kit goal and is kept for reference only.
+
 # The Path to 2,000 Kits — the honest arithmetic
 
 **Owner:** Sales Manager · **Prepared:** 2026-09-19

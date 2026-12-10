@@ -214,3 +214,14 @@ Each entry uses this shape:
 - **Affects:** every file. `known-facts.md` and `product-catalog.md` carry a notice pointing to the handoff until they are rewritten line by line.
 - **Revisit when:** Maya updates the handoff.
 
+---
+
+### D-018 — The goal is 3,000 monthly subscribers
+- **Date:** 2026-12-10
+- **Decision:** The business goal is **3,000 monthly subscribers to the Marine Biology Adventure Kits.** This replaces D-010 (sell 2,000 kits).
+- **Made by:** Maya Hawk ("3k monthly subscribers"), asked to choose between this and the 2,000-kit goal.
+- **Why it changed:** D-010 was set two days after the subscription was discontinued (D-005). The subscription has since returned as the main offer (D-017).
+- **What it means for the work:** success is measured by new subscribers and by how long they stay, not by kits shipped. The bulk-buyer plan in `sales/path-to-2000-kits.md` was built for the old goal and is no longer the main plan; bulk orders remain welcome as income.
+- **Affects:** `CLAUDE.md`, `company/goals-and-metrics.md`, every agent's headline metric, `sales/`, `tasks/master-task-list.md`
+- **Revisit when:** Maya changes it.
+

@@ -13,7 +13,7 @@
 
 | # | Question | Who needs it | Status |
 |---|---|---|---|
-| **DH-1** | **Which goal stands: 3,000 monthly subscribers (handoff) or 2,000 kits sold (D-010)?** Or both, with one first? Every plan is measured against this. | Everyone | ⬜ |
+| **DH-1** | ~~Which goal stands?~~ **ANSWERED 2026-12-10: 3,000 monthly subscribers (D-018).** | Everyone | ✅ |
 | DH-2 | **Does every Sharks kit contain a real fossil tooth at all three age levels?** The Dec 9 reel caption says every kit does. The handoff says fossil teeth go in Sharks and Sea Before Time kits; earlier card files say the younger level makes a clay tooth. | Product, Social | ⬜ |
 | DH-3 | **Homeschool by the Sea price: is $90 per child confirmed?** The handoff marks it "not re-confirmed Dec 9"; the content calendar says to confirm before posting. | Sales, Social | ⬜ |
 | DH-4 | **The content calendar (Dec 9 – Jan 4) breaks three handoff rules.** Captions say "drop it below" and "comment 🦈" (rule: never ask for comments); it plans 8 items a day (rule: 3 posts + 5 stories — same total, check it is what you want); Christmas orders are to ship Ground Advantage (rule: Media Mail). Rewrite the captions? | Social, Ops | ⬜ |
@@ -23,7 +23,8 @@
 | DH-8 | Starter Kit: is Sea Turtles still a first-box choice, and is the Starter Kit page now the main "Start Here" link? | Sales, Social | ⬜ |
 | DH-9 | International shipping (Canada $20, UK $24 per kit): is it live? | Ops, CX | ⬜ |
 | DH-10 | Is Florida sales tax being charged correctly in the store? *(A question for a CPA or bookkeeper, not the team.)* | CFO | ⬜ |
-| DH-11 | How many monthly subscribers are active today? Last count was 6 on Nov 18. | CFO, Sales | ⬜ |
+| DH-11 | 🔴 **How many monthly subscribers are active today?** Last count was 6 on Nov 18. This is now the headline number. | CFO, Sales | ⬜ |
+| DH-13 | **How many subscribers have cancelled so far, and after how many months?** Needed to plan the route to 3,000. | CFO, CX | ⬜ |
 | DH-12 | Local pickup at $39.99: the calendar claims about $28–30 profit per kit on a "$10 box cost cap". Is $10 the real cost of a packed kit? | Finance, CFO | ⬜ |
 
 ---

@@ -16,7 +16,9 @@
 
 | # | Task | Owner | Why now |
 |---|---|---|---|
-| D-1 | 🔴 **Decide the goal** — 3,000 subscribers or 2,000 kits (DH-1) | Maya | Everything else is measured against it |
+| D-1 | ✅ ~~Decide the goal~~ — **3,000 monthly subscribers** (D-018, 2026-12-10) | Maya | Done |
+| D-12 | **Build the route to 3,000 subscribers** — sign-ups needed per month, cancellations, cost per subscriber, packing capacity | Chief of Staff with CFO, Sales, Ops, CX | Replaces `sales/path-to-2000-kits.md` as the main plan |
+| D-13 | **Get today's subscriber count and cancellations from MemberPress** (DH-11, DH-13) | Maya | The starting line for D-12 |
 | D-2 | 🔴 **Take down the Black Friday "2 FREE KITS" banners** | Maya's OK, then store work | Expired Nov 30; still promising a free offer |
 | D-3 | 🔴 **Check the fossil-tooth claim before more Sharks posts** (DH-2) | Maya | A wrong product claim in an ad |
 | D-4 | 🔴 **Christmas: order-by date is Sun Dec 13** — confirm carrier and that stock is packed | Maya | Three days away |
