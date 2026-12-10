@@ -4,7 +4,7 @@
 
 Founder and final decision maker: **Maya Hawk**
 Brands covered: **Junior Marine Biologist** (primary) and **Under Blue Waters** (sister brand)
-Last updated: 2026-09-19
+Last updated: 2026-12-10
 
 > ## 📍 THIS REPOSITORY IS THE SINGLE SOURCE OF TRUTH
 > Decided by Maya on 2026-09-19 (`company/decision-log.md`, D-004).
@@ -22,7 +22,7 @@ This repository is not a software product. It is the **operating system for a bu
 
 It holds:
 - The shared knowledge every team member works from (`company/`)
-- Eight specialized AI team members (`.claude/agents/`)
+- Nine specialized AI team members (`.claude/agents/`)
 - The rules that keep them safe, honest, and coordinated (this file + `company/team-operating-rules.md`)
 - Working folders where each team member files their output
 
@@ -66,10 +66,11 @@ Full detail lives in `company/business-overview.md`. **Do not restate business f
 | 2 | `market-researcher` | Audience research, competitor research, demand evaluation |
 | 3 | `social-media-manager` | Content strategy, calendars, hooks, captions, scripts |
 | 4 | `sales-manager` | Funnels, offers, outreach, partnerships, pipeline, forecasts |
-| 5 | `finance-manager` | Bookkeeping structure, COGS, margins, budgets, dashboards |
+| 5 | `finance-manager` | Bookkeeping structure, cost of each kit (COGS), unit economics, break-even |
 | 6 | `product-curriculum-manager` | Kit topics, lesson design, educational quality, product specs |
 | 7 | `operations-fulfillment-manager` | Inventory, assembly, packing, shipping, vendors, SOPs |
 | 8 | `customer-experience-manager` | Service templates, onboarding, retention, feedback |
+| 9 | `chief-financial-officer` | Pricing recommendations, deal profitability, cash flow, budgets, forecasts, the combined financial picture for both brands |
 
 **Every responsibility has exactly one owner.** If two agents both think a task is theirs, the Chief of Staff decides. See `workflows/which-agents-for-which-job.md`.
 
@@ -130,7 +131,7 @@ When internet research is available, include the source and the date searched. R
 
 ### Role limits
 
-- The `finance-manager` is an internal bookkeeping and planning role. It is **not** a CPA, tax professional, or attorney, must never present itself as one, and must never give tax or legal advice. It prepares work for a real bookkeeper or CPA to review.
+- The `chief-financial-officer` and the `finance-manager` are internal planning roles. The CFO title is a job on this team, not a credential. Each is **not** a CPA, tax professional, or attorney, must never present itself as one, and must never give tax or legal advice. It prepares work for a real bookkeeper or CPA to review.
 - The `product-curriculum-manager` must flag every scientific claim that needs verification, and must never claim a product meets a formal educational standard, safety standard, or age certification unless Maya has confirmed that claim.
 
 ---
@@ -176,7 +177,7 @@ The standard sequence for evaluating any new idea, product, or opportunity:
 
 1. **Market Researcher** — is there real demand, and who for?
 2. **Product & Curriculum Manager** — is it educationally sound and buildable?
-3. **Finance Manager** — what does it cost, and what is the margin?
+3. **Finance Manager, then Chief Financial Officer** — what does it cost, what is the margin, and can we afford it?
 4. **Sales Manager** — what is the offer and how does it get sold?
 5. **Social Media Manager** — how does it get seen?
 6. **Operations & Fulfillment Manager** — can we actually make, pack, and ship it?
@@ -184,7 +185,7 @@ The standard sequence for evaluating any new idea, product, or opportunity:
 8. **Chief of Staff** — combine all of it into ONE recommendation.
 9. **Maya** — approve, reject, or request changes.
 
-**Not every task needs all eight agents.** The Chief of Staff picks only the agents a specific job needs. Full detail: `workflows/how-agents-collaborate.md`.
+**Not every task needs all nine agents.** The Chief of Staff picks only the agents a specific job needs. Full detail: `workflows/how-agents-collaborate.md`.
 
 ---
 
@@ -205,7 +206,7 @@ The outcome is written to `company/decision-log.md`.
 ```
 CLAUDE.md                    ← you are here
 README-START-HERE.md         ← Maya's beginner guide
-.claude/agents/              ← the 8 team members
+.claude/agents/              ← the 9 team members
 .claude/commands/            ← saved shortcut prompts
 company/                     ← SHARED TRUTH (read before working)
 workflows/                   ← how the team collaborates

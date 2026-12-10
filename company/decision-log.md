@@ -187,3 +187,15 @@ Each entry uses this shape:
 ---
 
 *(New decisions are appended below, newest last.)*
+
+---
+
+### D-016 — Add a Chief Financial Officer to the team
+- **Date:** 2026-12-10
+- **Decision:** The team gains a ninth member, the `chief-financial-officer`, covering both Junior Marine Biologist and Under Blue Waters.
+- **Made by:** Maya Hawk ("We need a chief financial officer.")
+- **How the work is split:** the Finance Manager owns what things cost (bookkeeping structure, COGS per kit, unit economics, break-even). The CFO owns what that means for decisions (pricing recommendations, deal profitability, cash flow, budgets, forecasts, the combined picture across both brands and both stores, the monthly briefing). *The split itself was drafted by the team to keep one owner per responsibility — Maya has not yet reviewed it.*
+- **Limits:** the title is a job on this team, not a credential. Not a CPA, tax professional, or financial advisor. Recommends only; Maya sets every price and approves every dollar.
+- **Affects:** `CLAUDE.md`, `.claude/agents/chief-financial-officer.md`, `.claude/agents/finance-manager.md`, `finance/README.md`, both `workflows/` files
+- **Revisit when:** the two finance roles overlap in practice, or Maya hires a human CFO, bookkeeper, or CPA.
+

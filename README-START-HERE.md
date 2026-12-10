@@ -6,7 +6,7 @@
 
 ## Part 1 — What this actually is, in plain language
 
-You now have **eight AI team members**. They aren't separate apps you log into. They're specialists that live inside this project, each with a written job description, and they only appear when their expertise is needed.
+You now have **nine AI team members**. They aren't separate apps you log into. They're specialists that live inside this project, each with a written job description, and they only appear when their expertise is needed.
 
 Think of it like this: you hired a small company. Each person has a role, a desk, a filing cabinet, and one rule they can never break — **they cannot do anything in the outside world without your permission.**
 
@@ -16,7 +16,7 @@ Think of it like this: you hired a small company. Each person has a role, a desk
 |---|---|
 | **Repository (or "repo")** | This project folder. It keeps a history of every change and backs it up online. Yours is on GitHub. |
 | **Markdown (.md)** | A plain text file with simple formatting. Every file here is one. You can open, read, and edit any of them like a document. |
-| **Agent** | One of your eight AI specialists. Each is defined by a file in `.claude/agents/`. |
+| **Agent** | One of your nine AI specialists. Each is defined by a file in `.claude/agents/`. |
 | **Branch** | A safe workspace. Your work sits on a branch, so nothing is ever destroyed. |
 | **Commit / push** | "Save a snapshot" and "back it up online." |
 
@@ -24,7 +24,7 @@ Think of it like this: you hired a small company. Each person has a role, a desk
 
 ---
 
-## Part 2 — Meet your eight team members
+## Part 2 — Meet your nine team members
 
 | Agent | Think of them as | Ask them about |
 |---|---|---|
@@ -32,7 +32,8 @@ Think of it like this: you hired a small company. Each person has a role, a desk
 | **Market Researcher** | Your analyst | Who buys, why, competitors, demand, pricing context |
 | **Social Media Manager** | Your content person | Posts, captions, video scripts, calendars, campaigns |
 | **Sales Manager** | Your sales lead | Funnels, offers, outreach, schools and camps, converting buyers to subscribers |
-| **Finance Manager** | Your bookkeeper *(not your CPA)* | Costs, margins, break-even, budgets, QuickBooks structure |
+| **Chief Financial Officer** | Your money strategist *(not your CPA)* | What to charge, whether a deal is worth taking, cash flow, budgets, forecasts, both brands in one picture |
+| **Finance Manager** | Your bookkeeper *(not your CPA)* | What each kit costs, margins, break-even, QuickBooks structure |
 | **Product & Curriculum Manager** | Your lead educator | The ~24 topics (14 named so far), kit design, lesson plans, science accuracy, safety |
 | **Operations & Fulfillment Manager** | Your logistics person | Inventory, assembly, packing, shipping, vendors |
 | **Customer Experience Manager** | Your customer care lead | FAQs, onboarding, cancellations, retention, reviews |
@@ -55,7 +56,7 @@ Everything they produce is a **draft in a file**, waiting for you.
 
 1. **They never make up numbers.** If a price or cost isn't confirmed, they write `NEEDS FOUNDER INPUT` rather than guess. A blank is always better than a confident wrong number.
 2. **They label everything** as CONFIRMED, ASSUMPTION, ESTIMATE, or NEEDS FOUNDER INPUT — so you always know what's real.
-3. **Your Finance Manager is not a CPA** and will say so. It prepares work for a real accountant to review.
+3. **Your Chief Financial Officer and Finance Manager are not CPAs** and will say so. They prepare work for a real accountant to review.
 
 ---
 
@@ -123,7 +124,7 @@ The shortcuts are conveniences, not requirements. All of these work:
    goals-and-metrics.md      what we're measuring
    team-operating-rules.md   the rules, in full
 
-📁 .claude/agents/         ← your eight team members
+📁 .claude/agents/         ← your nine team members
 📁 .claude/commands/       ← the shortcuts above
 📁 workflows/              ← how the team collaborates
 📁 templates/              ← reusable formats
@@ -160,7 +161,7 @@ You can't. Every change is saved in history and can be undone. Nothing here touc
 **"What if it makes something up?"**
 The system is built specifically against this. If you ever see a number you didn't provide, ask: *"Where did that number come from?"* It must be able to point to a source or a label. If it can't, tell it — that's a bug worth reporting.
 
-**"Do I have to use all eight?"**
+**"Do I have to use all nine?"**
 No. Most requests use one or two. The Chief of Staff picks the minimum needed — that's a deliberate design rule.
 
 **"What if I want to change how an agent works?"**

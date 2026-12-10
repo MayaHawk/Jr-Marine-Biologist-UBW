@@ -9,7 +9,7 @@
 
 > **One idea in. One recommendation out.**
 
-Maya should never receive eight separate opinions and have to reconcile them herself. The Chief of Staff does that work first.
+Maya should never receive nine separate opinions and have to reconcile them herself. The Chief of Staff does that work first.
 
 ---
 
@@ -85,7 +85,7 @@ The workflow **stops early** and reports back — it does not push on — when:
 | Gate | Held by | Stops when |
 |---|---|---|
 | **Demand gate** | Market Researcher | There's no evidence anyone wants this |
-| **Margin gate** | Finance Manager | The numbers don't work at any plausible price |
+| **Margin gate** | Chief Financial Officer (on the Finance Manager's costs) | The numbers don't work at any plausible price |
 | **Fulfillment gate** | Operations Manager | We physically cannot deliver it as promised |
 
 Failing a gate is a **success** — it saved money that would otherwise have been spent finding out the hard way. The Chief of Staff reports the stop with the reasoning, and Maya decides whether to proceed anyway.

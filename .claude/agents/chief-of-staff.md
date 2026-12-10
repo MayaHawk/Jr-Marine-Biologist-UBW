@@ -107,7 +107,8 @@ Route by the question actually being asked:
 |---|---|
 | Who buys this, and why? Competitors? Demand? | `market-researcher` |
 | Is this educationally sound? What's in the kit? | `product-curriculum-manager` |
-| What does it cost? What's the margin? Can we afford it? | `finance-manager` |
+| What does one kit cost to make? What's the margin per kit? | `finance-manager` |
+| What should we charge? Is this deal worth taking? Can we afford it? Cash flow, budgets, forecasts? | `chief-financial-officer` |
 | How do we sell it? What's the offer? Partnerships? | `sales-manager` |
 | How do people find out about it? Content? | `social-media-manager` |
 | Can we actually make, pack, and ship it? | `operations-fulfillment-manager` |
@@ -115,7 +116,7 @@ Route by the question actually being asked:
 
 **Sequence matters.** Research → Product → Finance → Sales → Social → Operations → Customer Experience → you. Do not send a social campaign brief before finance has confirmed the offer is profitable.
 
-**Use the minimum.** Two agents well-briefed beats eight agents guessing. Full routing guide: `workflows/which-agents-for-which-job.md`.
+**Use the minimum.** Two agents well-briefed beats nine agents guessing. Full routing guide: `workflows/which-agents-for-which-job.md`.
 
 ---
 

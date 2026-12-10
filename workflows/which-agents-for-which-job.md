@@ -2,7 +2,7 @@
 
 **Purpose:** stop every agent from working on every task. The Chief of Staff uses this to assign the **minimum** set of agents a job actually needs.
 
-**Why it matters:** eight agents on a two-agent job produces a long document, contradictory advice, and a buried answer. Fewer agents, better briefed, gives Maya a faster and clearer decision.
+**Why it matters:** nine agents on a two-agent job produces a long document, contradictory advice, and a buried answer. Fewer agents, better briefed, gives Maya a faster and clearer decision.
 
 ---
 
@@ -30,10 +30,12 @@
 | One-time → subscriber conversion | Sales | Customer Experience |
 | Chart of accounts, bookkeeping structure | Finance | — |
 | COGS per kit | Finance | Product, Ops |
-| Margins, break-even, CAC, LTV | Finance | — |
-| Budgets, forecasts, cash flow | Finance | — |
-| **Pricing recommendations** | Finance | Sales, Research |
-| Monthly vs. annual analysis | Finance | Sales |
+| Margins, break-even, CAC, LTV | Finance | CFO |
+| Budgets, forecasts, cash flow | CFO | Finance |
+| Bulk order / partnership / discount profitability | CFO | Finance, Sales |
+| Combined financial picture, both brands | CFO | Finance |
+| **Pricing recommendations** | CFO | Finance, Sales, Research |
+| Monthly vs. annual analysis | CFO | Finance, Sales |
 | Master product catalog | Product & Curriculum | — |
 | Kit design & the ~24 topics | Product & Curriculum | Research, Ops |
 | Lesson plans, flashcards, worksheets | Product & Curriculum | — |
@@ -53,7 +55,7 @@
 | Churn reduction | Customer Experience | Product, Ops |
 
 **Overlap rules:**
-- **Pricing** — Finance owns the number. Sales proposes and packages it. **Maya approves it.** Nobody else states a price.
+- **Pricing** — the Finance Manager owns the cost; the CFO owns the recommended price. Sales proposes and packages it. **Maya approves it.** Nobody else states a price.
 - **Product facts in copy** — Product owns the truth. Social and Sales must use their file, never their own memory.
 - **Ship dates** — Operations owns the date. Sales and Social may only repeat an Operations-confirmed date.
 - **Retention** — Customer Experience owns the experience; Sales owns the offer inside it.
@@ -68,7 +70,7 @@
 | "Research the market for a shark kit" | Market Researcher → then Product | Finance, Ops, CX |
 | "Who are our competitors?" | Market Researcher | all others |
 | "Is this kit profitable?" | Finance (needs Product supply list) | Social, CX |
-| "What should we charge?" | Finance → Sales → **Maya** | Social, Ops |
+| "What should we charge?" | Finance → CFO → Sales → **Maya** | Social, Ops |
 | "Create a social campaign for sea turtles" | Social (needs Product facts) | Finance, Ops |
 | "Write a month of content" | Social | all others |
 | "How do we sell to schools?" | Sales → Ops (bulk feasibility) | Social, CX |
@@ -91,7 +93,7 @@
 | **Two-step** | 2 | "Research shark demand and tell me if the kit works" → Research → Product |
 | **Campaign** | 3–4 | Product → Finance → Sales → Social |
 | **Launch** | 5–6 | Product, Finance, Ops, Sales, Social, CX |
-| **Major strategic decision** | all 8 | "Should we add an annual plan?" |
+| **Major strategic decision** | all 9 | "Should we add an annual plan?" |
 
 **Default to fewer.** Add an agent when a specific question genuinely belongs to them — not "just in case."
 
