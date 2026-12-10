@@ -18,11 +18,12 @@
 |---|---|---|---|
 | D-1 | ✅ ~~Decide the goal~~ — **3,000 monthly subscribers** (D-018, 2026-12-10) | Maya | Done |
 | D-12 | **Build the route to 3,000 subscribers** — sign-ups needed per month, cancellations, cost per subscriber, packing capacity | Chief of Staff with CFO, Sales, Ops, CX | Replaces `sales/path-to-2000-kits.md` as the main plan |
-| D-13 | **Get today's subscriber count and cancellations from MemberPress** (DH-11, DH-13) | Maya | The starting line for D-12 |
+| D-13 | ✅ Subscriber count taken from MemberPress emails: 17 active, 1 cancelled (2026-12-10). Confirm against MemberPress → Members when convenient | Maya | Done, pending a check |
+| D-14 | 🔴 **Watch the first renewals, Dec 13–29** — 12 subscribers reach their second payment; the only renewal so far failed once and then cancelled | CX (draft a failed-payment reply) → Maya | First real reading of how long subscribers stay |
 | D-2 | 🔴 **Take down the Black Friday "2 FREE KITS" banners** | Maya's OK, then store work | Expired Nov 30; still promising a free offer |
 | D-3 | 🔴 **Check the fossil-tooth claim before more Sharks posts** (DH-2) | Maya | A wrong product claim in an ad |
 | D-4 | 🔴 **Christmas: order-by date is Sun Dec 13** — confirm carrier and that stock is packed | Maya | Three days away |
-| D-5 | **Confirm the list of Nov 11–30 subscribers owed kit 12 + bonus kit** | Maya | A promise to customers with no record yet |
+| D-5 | **Confirm the list of Nov 11–30 subscribers owed kit 12 + bonus kit** — email notices show **12 sign-ups in that window** (ESTIMATE); match against the MemberPress export | Maya | A promise to customers with no record yet |
 | D-6 | **FAU Shark Lab call, Tue Dec 15** — prepare talking points | Sales (draft) → Maya | Already booked |
 | D-7 | **Confirm Homeschool by the Sea price** and fix the sign-up page deposit wording (DH-3) | Maya | Classes run Dec 11 and Dec 18 |
 | D-8 | **Rewrite calendar captions to match the social rules** (DH-4) | Social (draft) → Maya | 216 rows waiting on approval |

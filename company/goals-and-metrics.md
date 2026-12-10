@@ -17,7 +17,10 @@
 |---|---|---|
 | Price per subscriber | $45.99 a month | CONFIRMED (handoff, Dec 9) |
 | Active subscribers, last full count | 6, on 2026-11-18 ($275.94/month) | CONFIRMED (handoff) |
-| Active subscribers today | [NEEDS FOUNDER INPUT] — check MemberPress (DH-11) | NEEDS FOUNDER INPUT |
+| **Active subscribers, 2026-12-10** | **17** = 18 real sign-ups since Nov 4 − 1 cancellation. $781.83/month = 17 × $45.99 | ESTIMATE — counted from MemberPress notification emails in Maya's Gmail, read 2026-12-10; not yet checked against the MemberPress member list |
+| Sign-ups by period | Nov 4–10: 1 · Nov 11–30 (Black Friday offer): 12 · Dec 1–9: 5 | ESTIMATE (same source; dates worked out from email timestamps) |
+| Cancellations | 1 — joined Nov 4, second payment failed once then went through, cancelled Dec 9 | CONFIRMED by the cancellation email |
+| First renewals due | The 12 Black Friday sign-ups reach their second payment between about Dec 13 and Dec 29 | ESTIMATE (billed monthly on the sign-up date) |
 | Monthly income at 3,000 | **$137,970** = 3,000 × $45.99, before any discounts, cancellations or costs | ESTIMATE |
 | Kits to pack each month at 3,000 | 3,000 | ESTIMATE (one kit per subscriber per month) |
 | Packing time at 3,000 | **500 hours a month** = 3,000 × 10 minutes (D-014 rate), about three full-time packers | ESTIMATE |
@@ -25,7 +28,7 @@
 ### The three numbers that decide whether the goal is reached
 
 1. **New subscribers per month** — how many sign up.
-2. **Cancellations per month** (often called "churn") — how many leave. No figure exists yet. [NEEDS FOUNDER INPUT]
+2. **Cancellations per month** (often called "churn") — how many leave. Only one subscriber has reached a second month so far, and that one cancelled, so there is no usable rate yet. The first real reading comes when the Black Friday sign-ups renew from about Dec 13.
 3. **Cost to win one subscriber** — ad and partner spend divided by new subscribers. Partner payout is $7 per new subscriber (CONFIRMED); ad cost per subscriber is unknown. [NEEDS FOUNDER INPUT]
 
 A subscription business grows only while sign-ups exceed cancellations, so keeping subscribers matters as much as finding them.
